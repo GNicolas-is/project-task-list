@@ -1,0 +1,19 @@
+body{
+    background: linear-gradient(to bottom,rgb(86, 170, 196),rgb(185, 185, 197) 100%);
+    min-height: 100vh;
+}
+
+h1{
+    text-align: center;
+}
+
+input#taskInput{
+    margin-left:1.75%;
+    background-color: rgb(167, 255, 255);
+    padding: 1% 35% 1% 45%;
+}
+
+button#addBtn{
+    padding: 1%;
+    font-size: 85%;
+}
